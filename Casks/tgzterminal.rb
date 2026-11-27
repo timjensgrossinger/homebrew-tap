@@ -1,6 +1,6 @@
 cask "tgzterminal" do
-  version "2026.11.10"
-  sha256 "d510f936e9a8fe259a4a5482455fcc4547b27a0614cf1b8d6860eea859deb1d8"
+  version "2026.11.11"
+  sha256 "42463fe9481d886647b1644deef8490632586eef48b2048da7bcb1e6ddf76be7"
 
   url "https://github.com/timjensgrossinger/tgzterminal/releases/download/tgz-v#{version}/TGZTerminal.dmg"
   name "TGZTerminal"
